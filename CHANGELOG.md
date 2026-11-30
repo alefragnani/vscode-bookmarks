@@ -1,3 +1,26 @@
+## [14.2.0] - 2026-11-30
+### Added
+- Display bookmark labels inline in the editor (issue [#602](https://github.com/alefragnani/vscode-bookmarks/issues/602))
+- **az** translations (PR [#909](https://github.com/alefragnani/vscode-bookmarks/pull/909) - kudos to @jamalkamaladdin)
+- **de** translations (PR [#872](https://github.com/alefragnani/vscode-bookmarks/pull/872) - kudos to @notesjor)
+- **vi** translations (PR [#926](https://github.com/alefragnani/vscode-bookmarks/pull/926) - kudos to @dinhkarate)
+
+### Internal
+- Security Alert: serialize-javascript (dependabot [PR #927](https://github.com/alefragnani/vscode-bookmarks/pull/927))
+- Security Alert: fast-uri (dependabot [PR #925](https://github.com/alefragnani/vscode-bookmarks/pull/925))
+- Security Alert: brace-expansion (dependabot [PR #918](https://github.com/alefragnani/vscode-bookmarks/pull/918))
+- Security Alert: serialize-javascript (dependabot [PR #917](https://github.com/alefragnani/vscode-bookmarks/pull/917))
+- Security Alert: serialize-javascript, mocha and terser-webpack-plugin (dependabot [PR #911](https://github.com/alefragnani/vscode-bookmarks/pull/911))
+- Security Alert: js-yaml (dependabot [PR #910](https://github.com/alefragnani/vscode-bookmarks/pull/910))
+- Security Alert: browserslist (dependabot [PR #908](https://github.com/alefragnani/vscode-bookmarks/pull/908))
+- Security Alert: brace-expansion (dependabot [PR #907](https://github.com/alefragnani/vscode-bookmarks/pull/907))
+- Security Alert: fast-uri (dependabot [PR #906](https://github.com/alefragnani/vscode-bookmarks/pull/906))
+- Security Alert: js-yaml (dependabot [PR #901](https://github.com/alefragnani/vscode-bookmarks/pull/901))
+- Security Alert: fast-uri (dependabot [PR #900](https://github.com/alefragnani/vscode-bookmarks/pull/900))
+- Security Alert: js-yaml (dependabot [PR #896](https://github.com/alefragnani/vscode-bookmarks/pull/896))
+- Security Alert: picomatch (dependabot [PR #892](https://github.com/alefragnani/vscode-bookmarks/pull/892))
+- Security Alert: fast-uri (dependabot [PR #887](https://github.com/alefragnani/vscode-bookmarks/pull/887))
+
 ## [14.1.1] - 2026-04-07
 ### Fixed
 - Fix kudos attribution in v14.1.0 release notes (issue [#882](https://github.com/alefragnani/vscode-bookmarks/issues/882))
