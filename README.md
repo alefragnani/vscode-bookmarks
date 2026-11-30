@@ -3,15 +3,13 @@
   <a title="Learn more about Bookmarks" href="http://github.com/alefragnani/vscode-bookmarks"><img src="https://raw.githubusercontent.com/alefragnani/vscode-bookmarks/master/images/vscode-bookmarks-logo-readme.png" alt="Bookmarks Logo" width="50%" /></a>
 </p>
 
-# What's new in Bookmarks 14.1
+# What's new in Bookmarks 14.2
 
+* Adds **Inline Label**
+* Adds **Azerbaijani**, **German** and **Vietnamese** translation
 * Adds **Export** support
 * Improved **Side Bar**
 * Improved **Labeled Bookmark**
-* Fully Open Source again
-* Adds **Persian**, **French**, **Hindi** and **Polish** translations
-* Setting to customize overview ruler lane
-* Published to **Open VSX**
 
 # Support
 
