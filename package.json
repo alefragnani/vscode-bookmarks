@@ -27,6 +27,9 @@
         "virtualWorkspaces": true,
         "untrustedWorkspaces": {
             "supported": true
+        },
+        "agentsWindow": {
+            "supported": true
         }
     },
     "icon": "docs/images/icon.png",
