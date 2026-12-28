@@ -34,6 +34,7 @@ import { Selection } from "vscode";
 import { EditorLineNumberContextParams, updateLinesWithBookmarkContext } from "./gutter/editorLineNumberContext";
 import { registerGutterCommands } from "./gutter/commands";
 import { registerWalkthrough } from "./commands/walkthrough";
+import { registerAutomationBridge } from "./automation";
 
 // this method is called when vs code is activated
 export async function activate(context: vscode.ExtensionContext) {
@@ -1078,4 +1079,13 @@ export async function activate(context: vscode.ExtensionContext) {
         updateDecorations();
         updateLinesWithBookmarkContext(activeController.activeFile);
     }
+
+    // Local patch: expose a localhost bridge for the bookmarks MCP server.
+    context.subscriptions.push(registerAutomationBridge({
+        getControllers: () => controllers,
+        getActiveController: () => activeController,
+        saveWorkspaceState,
+        updateDecorations,
+        refreshSidebar: () => bookmarkProvider.refresh(),
+    }));
 }
